@@ -1,0 +1,7 @@
+pandas
+matplotlib
+wbdata
+scikit-learn
+streamlit
+plotly
+numpy
